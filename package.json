@@ -1,0 +1,1 @@
+{"name":"pubg3d-server","version":"1.0.0","description":"Сервер онлайна для PUBG 3D ULTRA","main":"server.js","scripts":{"start":"node server.js"},"engines":{"node":">=18"}}
